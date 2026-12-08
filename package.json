@@ -1,0 +1,13 @@
+{
+  "name": "turtle-marketing-intelligence",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Turtle Marketing Intelligence (TMI) - Multi-Agency Cloud Marketing Performance & Reporting Application",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
